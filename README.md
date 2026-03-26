@@ -1,0 +1,2 @@
+# Legion-7i-16IAX10-300x600
+Legion-7i-16IAX10-300x600
